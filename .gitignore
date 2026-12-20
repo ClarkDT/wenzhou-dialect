@@ -1,0 +1,5 @@
+*.wav
+*.mp3
+*.m4a
+*.webm
+__pycache__/
