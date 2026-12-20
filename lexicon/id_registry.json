@@ -1,7 +1,7 @@
 {
   "version": "0.2",
   "rule": "ID是词条永久身份,永不复用/永不随排序变化;word正字是可替换属性,校准换字时旧写法降为异写并记CHANGELOG",
-  "next_id": 6455,
+  "next_id": 7333,
   "entries": {
     "WZ0001": {
       "current_word": "一",
@@ -25866,6 +25866,3518 @@
     },
     "WZ6454": {
       "current_word": "挨",
+      "history": []
+    },
+    "WZ6455": {
+      "current_word": "吃茶",
+      "history": []
+    },
+    "WZ6456": {
+      "current_word": "吃水",
+      "history": []
+    },
+    "WZ6457": {
+      "current_word": "吃老酒",
+      "history": []
+    },
+    "WZ6458": {
+      "current_word": "吃烟",
+      "history": []
+    },
+    "WZ6459": {
+      "current_word": "吃闲食",
+      "history": []
+    },
+    "WZ6460": {
+      "current_word": "添饭",
+      "history": []
+    },
+    "WZ6461": {
+      "current_word": "配饭",
+      "history": []
+    },
+    "WZ6462": {
+      "current_word": "淘饭",
+      "history": []
+    },
+    "WZ6463": {
+      "current_word": "烧饭",
+      "history": []
+    },
+    "WZ6464": {
+      "current_word": "烧菜",
+      "history": []
+    },
+    "WZ6465": {
+      "current_word": "煠菜",
+      "history": []
+    },
+    "WZ6466": {
+      "current_word": "困昼",
+      "history": []
+    },
+    "WZ6467": {
+      "current_word": "困晏",
+      "history": []
+    },
+    "WZ6468": {
+      "current_word": "困着",
+      "history": []
+    },
+    "WZ6469": {
+      "current_word": "爬起",
+      "history": []
+    },
+    "WZ6470": {
+      "current_word": "歇歇",
+      "history": []
+    },
+    "WZ6471": {
+      "current_word": "宿夜",
+      "history": []
+    },
+    "WZ6472": {
+      "current_word": "行路",
+      "history": []
+    },
+    "WZ6473": {
+      "current_word": "行街",
+      "history": []
+    },
+    "WZ6474": {
+      "current_word": "慢慢行",
+      "history": []
+    },
+    "WZ6475": {
+      "current_word": "走爻",
+      "history": []
+    },
+    "WZ6476": {
+      "current_word": "归去",
+      "history": []
+    },
+    "WZ6477": {
+      "current_word": "归屋",
+      "history": []
+    },
+    "WZ6478": {
+      "current_word": "转来",
+      "history": []
+    },
+    "WZ6479": {
+      "current_word": "落楼",
+      "history": []
+    },
+    "WZ6480": {
+      "current_word": "落车",
+      "history": []
+    },
+    "WZ6481": {
+      "current_word": "搭车",
+      "history": []
+    },
+    "WZ6482": {
+      "current_word": "徛起",
+      "history": []
+    },
+    "WZ6483": {
+      "current_word": "坐落",
+      "history": []
+    },
+    "WZ6484": {
+      "current_word": "跔落",
+      "history": []
+    },
+    "WZ6485": {
+      "current_word": "倒落",
+      "history": []
+    },
+    "WZ6486": {
+      "current_word": "掼跤",
+      "history": []
+    },
+    "WZ6487": {
+      "current_word": "佗来",
+      "history": []
+    },
+    "WZ6488": {
+      "current_word": "抯牢",
+      "history": []
+    },
+    "WZ6489": {
+      "current_word": "囥落",
+      "history": []
+    },
+    "WZ6490": {
+      "current_word": "囥起",
+      "history": []
+    },
+    "WZ6491": {
+      "current_word": "匄人",
+      "history": []
+    },
+    "WZ6492": {
+      "current_word": "掼爻",
+      "history": []
+    },
+    "WZ6493": {
+      "current_word": "掇菜",
+      "history": []
+    },
+    "WZ6494": {
+      "current_word": "揿落",
+      "history": []
+    },
+    "WZ6495": {
+      "current_word": "搣开",
+      "history": []
+    },
+    "WZ6496": {
+      "current_word": "揢牢",
+      "history": []
+    },
+    "WZ6497": {
+      "current_word": "拗断",
+      "history": []
+    },
+    "WZ6498": {
+      "current_word": "捋起",
+      "history": []
+    },
+    "WZ6499": {
+      "current_word": "缚鞋带",
+      "history": []
+    },
+    "WZ6500": {
+      "current_word": "拣起",
+      "history": []
+    },
+    "WZ6501": {
+      "current_word": "拣菜",
+      "history": []
+    },
+    "WZ6502": {
+      "current_word": "绞干",
+      "history": []
+    },
+    "WZ6503": {
+      "current_word": "沃水",
+      "history": []
+    },
+    "WZ6504": {
+      "current_word": "拍门",
+      "history": []
+    },
+    "WZ6505": {
+      "current_word": "闩门",
+      "history": []
+    },
+    "WZ6506": {
+      "current_word": "揩面",
+      "history": []
+    },
+    "WZ6507": {
+      "current_word": "扫涂",
+      "history": []
+    },
+    "WZ6508": {
+      "current_word": "汏衣裳",
+      "history": []
+    },
+    "WZ6509": {
+      "current_word": "汏浴",
+      "history": []
+    },
+    "WZ6510": {
+      "current_word": "晒日头",
+      "history": []
+    },
+    "WZ6511": {
+      "current_word": "倒粪扫",
+      "history": []
+    },
+    "WZ6512": {
+      "current_word": "理物事",
+      "history": []
+    },
+    "WZ6513": {
+      "current_word": "烫衣裳",
+      "history": []
+    },
+    "WZ6514": {
+      "current_word": "着衣裳",
+      "history": []
+    },
+    "WZ6515": {
+      "current_word": "结绒衫",
+      "history": []
+    },
+    "WZ6516": {
+      "current_word": "剃头",
+      "history": []
+    },
+    "WZ6517": {
+      "current_word": "搽药",
+      "history": []
+    },
+    "WZ6518": {
+      "current_word": "妆好",
+      "history": []
+    },
+    "WZ6519": {
+      "current_word": "落爻",
+      "history": []
+    },
+    "WZ6520": {
+      "current_word": "忘爻",
+      "history": []
+    },
+    "WZ6521": {
+      "current_word": "眙眙",
+      "history": []
+    },
+    "WZ6522": {
+      "current_word": "眙见",
+      "history": []
+    },
+    "WZ6523": {
+      "current_word": "眙病",
+      "history": []
+    },
+    "WZ6524": {
+      "current_word": "眙闹热",
+      "history": []
+    },
+    "WZ6525": {
+      "current_word": "望人",
+      "history": []
+    },
+    "WZ6526": {
+      "current_word": "听讲",
+      "history": []
+    },
+    "WZ6527": {
+      "current_word": "讲话",
+      "history": []
+    },
+    "WZ6528": {
+      "current_word": "讲闲话",
+      "history": []
+    },
+    "WZ6529": {
+      "current_word": "话你听",
+      "history": []
+    },
+    "WZ6530": {
+      "current_word": "话人",
+      "history": []
+    },
+    "WZ6531": {
+      "current_word": "褒人",
+      "history": []
+    },
+    "WZ6532": {
+      "current_word": "喊人",
+      "history": []
+    },
+    "WZ6533": {
+      "current_word": "相骂",
+      "history": []
+    },
+    "WZ6534": {
+      "current_word": "謴细儿",
+      "history": []
+    },
+    "WZ6535": {
+      "current_word": "认得",
+      "history": []
+    },
+    "WZ6536": {
+      "current_word": "买物事",
+      "history": []
+    },
+    "WZ6537": {
+      "current_word": "讲价",
+      "history": []
+    },
+    "WZ6538": {
+      "current_word": "匄钞票",
+      "history": []
+    },
+    "WZ6539": {
+      "current_word": "使钞票",
+      "history": []
+    },
+    "WZ6540": {
+      "current_word": "蚀本",
+      "history": []
+    },
+    "WZ6541": {
+      "current_word": "卖断",
+      "history": []
+    },
+    "WZ6542": {
+      "current_word": "办货",
+      "history": []
+    },
+    "WZ6543": {
+      "current_word": "调过",
+      "history": []
+    },
+    "WZ6544": {
+      "current_word": "帮衬",
+      "history": []
+    },
+    "WZ6545": {
+      "current_word": "讨便宜",
+      "history": []
+    },
+    "WZ6546": {
+      "current_word": "寻人",
+      "history": []
+    },
+    "WZ6547": {
+      "current_word": "寻物事",
+      "history": []
+    },
+    "WZ6548": {
+      "current_word": "寻头路",
+      "history": []
+    },
+    "WZ6549": {
+      "current_word": "帮手",
+      "history": []
+    },
+    "WZ6550": {
+      "current_word": "做工",
+      "history": []
+    },
+    "WZ6551": {
+      "current_word": "请人客",
+      "history": []
+    },
+    "WZ6552": {
+      "current_word": "坐人家",
+      "history": []
+    },
+    "WZ6553": {
+      "current_word": "读学堂",
+      "history": []
+    },
+    "WZ6554": {
+      "current_word": "赴不及",
+      "history": []
+    },
+    "WZ6555": {
+      "current_word": "汏碗",
+      "history": []
+    },
+    "WZ6556": {
+      "current_word": "汏菜",
+      "history": []
+    },
+    "WZ6557": {
+      "current_word": "汏米",
+      "history": []
+    },
+    "WZ6558": {
+      "current_word": "刷镬",
+      "history": []
+    },
+    "WZ6559": {
+      "current_word": "烧镬",
+      "history": []
+    },
+    "WZ6560": {
+      "current_word": "装饭",
+      "history": []
+    },
+    "WZ6561": {
+      "current_word": "装汤",
+      "history": []
+    },
+    "WZ6562": {
+      "current_word": "斩肉",
+      "history": []
+    },
+    "WZ6563": {
+      "current_word": "斩排骨",
+      "history": []
+    },
+    "WZ6564": {
+      "current_word": "剖鱼",
+      "history": []
+    },
+    "WZ6565": {
+      "current_word": "煠番薯",
+      "history": []
+    },
+    "WZ6566": {
+      "current_word": "炊糕",
+      "history": []
+    },
+    "WZ6567": {
+      "current_word": "馏饭",
+      "history": []
+    },
+    "WZ6568": {
+      "current_word": "焐饭",
+      "history": []
+    },
+    "WZ6569": {
+      "current_word": "裹粽",
+      "history": []
+    },
+    "WZ6570": {
+      "current_word": "搓圆儿",
+      "history": []
+    },
+    "WZ6571": {
+      "current_word": "揉粉",
+      "history": []
+    },
+    "WZ6572": {
+      "current_word": "揩桌",
+      "history": []
+    },
+    "WZ6573": {
+      "current_word": "揩鞋",
+      "history": []
+    },
+    "WZ6574": {
+      "current_word": "绞面巾",
+      "history": []
+    },
+    "WZ6575": {
+      "current_word": "浸衣裳",
+      "history": []
+    },
+    "WZ6576": {
+      "current_word": "浸豆",
+      "history": []
+    },
+    "WZ6577": {
+      "current_word": "掸灰",
+      "history": []
+    },
+    "WZ6578": {
+      "current_word": "担水",
+      "history": []
+    },
+    "WZ6579": {
+      "current_word": "驮米",
+      "history": []
+    },
+    "WZ6580": {
+      "current_word": "掇凳",
+      "history": []
+    },
+    "WZ6581": {
+      "current_word": "掇桌",
+      "history": []
+    },
+    "WZ6582": {
+      "current_word": "搬屋",
+      "history": []
+    },
+    "WZ6583": {
+      "current_word": "钉被",
+      "history": []
+    },
+    "WZ6584": {
+      "current_word": "结绒线",
+      "history": []
+    },
+    "WZ6585": {
+      "current_word": "摊被",
+      "history": []
+    },
+    "WZ6586": {
+      "current_word": "揿门铃",
+      "history": []
+    },
+    "WZ6587": {
+      "current_word": "揿开关",
+      "history": []
+    },
+    "WZ6588": {
+      "current_word": "晒被",
+      "history": []
+    },
+    "WZ6589": {
+      "current_word": "门关牢",
+      "history": []
+    },
+    "WZ6590": {
+      "current_word": "细细儿",
+      "history": []
+    },
+    "WZ6591": {
+      "current_word": "温吞吞",
+      "history": []
+    },
+    "WZ6592": {
+      "current_word": "阔落",
+      "history": []
+    },
+    "WZ6593": {
+      "current_word": "逼狭",
+      "history": []
+    },
+    "WZ6594": {
+      "current_word": "松宽",
+      "history": []
+    },
+    "WZ6595": {
+      "current_word": "薄薄儿",
+      "history": []
+    },
+    "WZ6596": {
+      "current_word": "薄削削",
+      "history": []
+    },
+    "WZ6597": {
+      "current_word": "重坠坠",
+      "history": []
+    },
+    "WZ6598": {
+      "current_word": "轻爽",
+      "history": []
+    },
+    "WZ6599": {
+      "current_word": "轻省",
+      "history": []
+    },
+    "WZ6600": {
+      "current_word": "碧碧绿",
+      "history": []
+    },
+    "WZ6601": {
+      "current_word": "密实",
+      "history": []
+    },
+    "WZ6602": {
+      "current_word": "肥肥儿",
+      "history": []
+    },
+    "WZ6603": {
+      "current_word": "簇新",
+      "history": []
+    },
+    "WZ6604": {
+      "current_word": "崭崭新",
+      "history": []
+    },
+    "WZ6605": {
+      "current_word": "雪雪白",
+      "history": []
+    },
+    "WZ6606": {
+      "current_word": "老硬",
+      "history": []
+    },
+    "WZ6607": {
+      "current_word": "糠心",
+      "history": []
+    },
+    "WZ6608": {
+      "current_word": "好眙",
+      "history": []
+    },
+    "WZ6609": {
+      "current_word": "难眙",
+      "history": []
+    },
+    "WZ6610": {
+      "current_word": "丑相",
+      "history": []
+    },
+    "WZ6611": {
+      "current_word": "齐整",
+      "history": []
+    },
+    "WZ6612": {
+      "current_word": "白煞煞",
+      "history": []
+    },
+    "WZ6613": {
+      "current_word": "清爽",
+      "history": []
+    },
+    "WZ6614": {
+      "current_word": "爽利",
+      "history": []
+    },
+    "WZ6615": {
+      "current_word": "适意",
+      "history": []
+    },
+    "WZ6616": {
+      "current_word": "舒齐",
+      "history": []
+    },
+    "WZ6617": {
+      "current_word": "停当",
+      "history": []
+    },
+    "WZ6618": {
+      "current_word": "顺当",
+      "history": []
+    },
+    "WZ6619": {
+      "current_word": "龌龊",
+      "history": []
+    },
+    "WZ6620": {
+      "current_word": "乌糟糟",
+      "history": []
+    },
+    "WZ6621": {
+      "current_word": "拉杂",
+      "history": []
+    },
+    "WZ6622": {
+      "current_word": "经用",
+      "history": []
+    },
+    "WZ6623": {
+      "current_word": "精精光",
+      "history": []
+    },
+    "WZ6624": {
+      "current_word": "喷喷香",
+      "history": []
+    },
+    "WZ6625": {
+      "current_word": "香馥馥",
+      "history": []
+    },
+    "WZ6626": {
+      "current_word": "臭熏熏",
+      "history": []
+    },
+    "WZ6627": {
+      "current_word": "餲气",
+      "history": []
+    },
+    "WZ6628": {
+      "current_word": "油餲",
+      "history": []
+    },
+    "WZ6629": {
+      "current_word": "焦臭",
+      "history": []
+    },
+    "WZ6630": {
+      "current_word": "鲜灵",
+      "history": []
+    },
+    "WZ6631": {
+      "current_word": "透鲜",
+      "history": []
+    },
+    "WZ6632": {
+      "current_word": "墨墨乌",
+      "history": []
+    },
+    "WZ6633": {
+      "current_word": "蜜蜜甜",
+      "history": []
+    },
+    "WZ6634": {
+      "current_word": "乌洞洞",
+      "history": []
+    },
+    "WZ6635": {
+      "current_word": "酸咪咪",
+      "history": []
+    },
+    "WZ6636": {
+      "current_word": "死咸",
+      "history": []
+    },
+    "WZ6637": {
+      "current_word": "咸津津",
+      "history": []
+    },
+    "WZ6638": {
+      "current_word": "淡刮刮",
+      "history": []
+    },
+    "WZ6639": {
+      "current_word": "黄腊腊",
+      "history": []
+    },
+    "WZ6640": {
+      "current_word": "乌青",
+      "history": []
+    },
+    "WZ6641": {
+      "current_word": "腻滞",
+      "history": []
+    },
+    "WZ6642": {
+      "current_word": "软软儿",
+      "history": []
+    },
+    "WZ6643": {
+      "current_word": "烂糊",
+      "history": []
+    },
+    "WZ6644": {
+      "current_word": "稀稀烂",
+      "history": []
+    },
+    "WZ6645": {
+      "current_word": "糯滋滋",
+      "history": []
+    },
+    "WZ6646": {
+      "current_word": "松泡",
+      "history": []
+    },
+    "WZ6647": {
+      "current_word": "乌沉沉",
+      "history": []
+    },
+    "WZ6648": {
+      "current_word": "松爽",
+      "history": []
+    },
+    "WZ6649": {
+      "current_word": "松活",
+      "history": []
+    },
+    "WZ6650": {
+      "current_word": "活络",
+      "history": []
+    },
+    "WZ6651": {
+      "current_word": "硬绷绷",
+      "history": []
+    },
+    "WZ6652": {
+      "current_word": "铁铁硬",
+      "history": []
+    },
+    "WZ6653": {
+      "current_word": "板实",
+      "history": []
+    },
+    "WZ6654": {
+      "current_word": "潮韧",
+      "history": []
+    },
+    "WZ6655": {
+      "current_word": "绷绷紧",
+      "history": []
+    },
+    "WZ6656": {
+      "current_word": "毛糙",
+      "history": []
+    },
+    "WZ6657": {
+      "current_word": "溜溜滑",
+      "history": []
+    },
+    "WZ6658": {
+      "current_word": "粘搭搭",
+      "history": []
+    },
+    "WZ6659": {
+      "current_word": "乌焦焦",
+      "history": []
+    },
+    "WZ6660": {
+      "current_word": "瘪塌塌",
+      "history": []
+    },
+    "WZ6661": {
+      "current_word": "笔笔直",
+      "history": []
+    },
+    "WZ6662": {
+      "current_word": "弯转",
+      "history": []
+    },
+    "WZ6663": {
+      "current_word": "平平展展",
+      "history": []
+    },
+    "WZ6664": {
+      "current_word": "齐截",
+      "history": []
+    },
+    "WZ6665": {
+      "current_word": "削削尖",
+      "history": []
+    },
+    "WZ6666": {
+      "current_word": "滚滚圆",
+      "history": []
+    },
+    "WZ6667": {
+      "current_word": "快当",
+      "history": []
+    },
+    "WZ6668": {
+      "current_word": "飞飞快",
+      "history": []
+    },
+    "WZ6669": {
+      "current_word": "焦干",
+      "history": []
+    },
+    "WZ6670": {
+      "current_word": "干焦焦",
+      "history": []
+    },
+    "WZ6671": {
+      "current_word": "透湿",
+      "history": []
+    },
+    "WZ6672": {
+      "current_word": "湿搭搭",
+      "history": []
+    },
+    "WZ6673": {
+      "current_word": "水塌塌",
+      "history": []
+    },
+    "WZ6674": {
+      "current_word": "血血红",
+      "history": []
+    },
+    "WZ6675": {
+      "current_word": "蔫搭搭",
+      "history": []
+    },
+    "WZ6676": {
+      "current_word": "滚滚热",
+      "history": []
+    },
+    "WZ6677": {
+      "current_word": "冰冰冷",
+      "history": []
+    },
+    "WZ6678": {
+      "current_word": "冷浸浸",
+      "history": []
+    },
+    "WZ6679": {
+      "current_word": "红喷喷",
+      "history": []
+    },
+    "WZ6680": {
+      "current_word": "好嬉",
+      "history": []
+    },
+    "WZ6681": {
+      "current_word": "罪过",
+      "history": []
+    },
+    "WZ6682": {
+      "current_word": "作孽",
+      "history": []
+    },
+    "WZ6683": {
+      "current_word": "腻心",
+      "history": []
+    },
+    "WZ6684": {
+      "current_word": "邋遢",
+      "history": []
+    },
+    "WZ6685": {
+      "current_word": "滑头",
+      "history": []
+    },
+    "WZ6686": {
+      "current_word": "硬扎",
+      "history": []
+    },
+    "WZ6687": {
+      "current_word": "牢靠",
+      "history": []
+    },
+    "WZ6688": {
+      "current_word": "落胃",
+      "history": []
+    },
+    "WZ6689": {
+      "current_word": "石硬",
+      "history": []
+    },
+    "WZ6690": {
+      "current_word": "蜜甜",
+      "history": []
+    },
+    "WZ6691": {
+      "current_word": "喷香",
+      "history": []
+    },
+    "WZ6692": {
+      "current_word": "乌焦",
+      "history": []
+    },
+    "WZ6693": {
+      "current_word": "犟",
+      "history": []
+    },
+    "WZ6694": {
+      "current_word": "推扳",
+      "history": []
+    },
+    "WZ6695": {
+      "current_word": "蹩脚",
+      "history": []
+    },
+    "WZ6696": {
+      "current_word": "吃价",
+      "history": []
+    },
+    "WZ6697": {
+      "current_word": "来事",
+      "history": []
+    },
+    "WZ6698": {
+      "current_word": "灵光",
+      "history": []
+    },
+    "WZ6699": {
+      "current_word": "热络",
+      "history": []
+    },
+    "WZ6700": {
+      "current_word": "做人家",
+      "history": []
+    },
+    "WZ6701": {
+      "current_word": "湿嗒嗒",
+      "history": []
+    },
+    "WZ6702": {
+      "current_word": "黏搭搭",
+      "history": []
+    },
+    "WZ6703": {
+      "current_word": "实笃笃",
+      "history": []
+    },
+    "WZ6704": {
+      "current_word": "急吼吼",
+      "history": []
+    },
+    "WZ6705": {
+      "current_word": "木知木觉",
+      "history": []
+    },
+    "WZ6706": {
+      "current_word": "乌七八糟",
+      "history": []
+    },
+    "WZ6707": {
+      "current_word": "咸齁齁",
+      "history": []
+    },
+    "WZ6708": {
+      "current_word": "危险",
+      "history": []
+    },
+    "WZ6709": {
+      "current_word": "恁",
+      "history": []
+    },
+    "WZ6710": {
+      "current_word": "甮",
+      "history": []
+    },
+    "WZ6711": {
+      "current_word": "甮讲",
+      "history": []
+    },
+    "WZ6712": {
+      "current_word": "落尾",
+      "history": []
+    },
+    "WZ6713": {
+      "current_word": "原旧",
+      "history": []
+    },
+    "WZ6714": {
+      "current_word": "本生",
+      "history": []
+    },
+    "WZ6715": {
+      "current_word": "拢总",
+      "history": []
+    },
+    "WZ6716": {
+      "current_word": "偏生",
+      "history": []
+    },
+    "WZ6717": {
+      "current_word": "特为",
+      "history": []
+    },
+    "WZ6718": {
+      "current_word": "光景",
+      "history": []
+    },
+    "WZ6719": {
+      "current_word": "一记",
+      "history": []
+    },
+    "WZ6720": {
+      "current_word": "险险儿",
+      "history": []
+    },
+    "WZ6721": {
+      "current_word": "横竖",
+      "history": []
+    },
+    "WZ6722": {
+      "current_word": "有数",
+      "history": []
+    },
+    "WZ6723": {
+      "current_word": "太公",
+      "history": []
+    },
+    "WZ6724": {
+      "current_word": "太婆",
+      "history": []
+    },
+    "WZ6725": {
+      "current_word": "姑婆",
+      "history": []
+    },
+    "WZ6726": {
+      "current_word": "舅公",
+      "history": []
+    },
+    "WZ6727": {
+      "current_word": "姑丈",
+      "history": []
+    },
+    "WZ6728": {
+      "current_word": "姨丈",
+      "history": []
+    },
+    "WZ6729": {
+      "current_word": "娘舅",
+      "history": []
+    },
+    "WZ6730": {
+      "current_word": "爷娘",
+      "history": []
+    },
+    "WZ6731": {
+      "current_word": "两公婆",
+      "history": []
+    },
+    "WZ6732": {
+      "current_word": "女子客",
+      "history": []
+    },
+    "WZ6733": {
+      "current_word": "邻舍",
+      "history": []
+    },
+    "WZ6734": {
+      "current_word": "收生婆",
+      "history": []
+    },
+    "WZ6735": {
+      "current_word": "媒人婆",
+      "history": []
+    },
+    "WZ6736": {
+      "current_word": "后爷",
+      "history": []
+    },
+    "WZ6737": {
+      "current_word": "炊饭",
+      "history": []
+    },
+    "WZ6738": {
+      "current_word": "芥菜饭",
+      "history": []
+    },
+    "WZ6739": {
+      "current_word": "乌饭",
+      "history": []
+    },
+    "WZ6740": {
+      "current_word": "甜饭",
+      "history": []
+    },
+    "WZ6741": {
+      "current_word": "番荠饭",
+      "history": []
+    },
+    "WZ6742": {
+      "current_word": "薄粥",
+      "history": []
+    },
+    "WZ6743": {
+      "current_word": "厚粥",
+      "history": []
+    },
+    "WZ6744": {
+      "current_word": "菜粥",
+      "history": []
+    },
+    "WZ6745": {
+      "current_word": "冷饭头",
+      "history": []
+    },
+    "WZ6746": {
+      "current_word": "天光饭",
+      "history": []
+    },
+    "WZ6747": {
+      "current_word": "日昼饭",
+      "history": []
+    },
+    "WZ6748": {
+      "current_word": "黄昏饭",
+      "history": []
+    },
+    "WZ6749": {
+      "current_word": "米面",
+      "history": []
+    },
+    "WZ6750": {
+      "current_word": "炒米面",
+      "history": []
+    },
+    "WZ6751": {
+      "current_word": "炒粉干",
+      "history": []
+    },
+    "WZ6752": {
+      "current_word": "拌粉干",
+      "history": []
+    },
+    "WZ6753": {
+      "current_word": "猪脏粉",
+      "history": []
+    },
+    "WZ6754": {
+      "current_word": "水粉干",
+      "history": []
+    },
+    "WZ6755": {
+      "current_word": "索面",
+      "history": []
+    },
+    "WZ6756": {
+      "current_word": "姜酒面",
+      "history": []
+    },
+    "WZ6757": {
+      "current_word": "太平面",
+      "history": []
+    },
+    "WZ6758": {
+      "current_word": "馄饨担",
+      "history": []
+    },
+    "WZ6759": {
+      "current_word": "肉馒头",
+      "history": []
+    },
+    "WZ6760": {
+      "current_word": "菜馒头",
+      "history": []
+    },
+    "WZ6761": {
+      "current_word": "寿桃馒头",
+      "history": []
+    },
+    "WZ6762": {
+      "current_word": "麦饼",
+      "history": []
+    },
+    "WZ6763": {
+      "current_word": "绵菜饼",
+      "history": []
+    },
+    "WZ6764": {
+      "current_word": "灯盏糕",
+      "history": []
+    },
+    "WZ6765": {
+      "current_word": "油炸桧",
+      "history": []
+    },
+    "WZ6766": {
+      "current_word": "豆腐软",
+      "history": []
+    },
+    "WZ6767": {
+      "current_word": "豆腐浆",
+      "history": []
+    },
+    "WZ6768": {
+      "current_word": "鸡卵糕",
+      "history": []
+    },
+    "WZ6769": {
+      "current_word": "太平卵",
+      "history": []
+    },
+    "WZ6770": {
+      "current_word": "红卵",
+      "history": []
+    },
+    "WZ6771": {
+      "current_word": "卵茶",
+      "history": []
+    },
+    "WZ6772": {
+      "current_word": "汤圆儿",
+      "history": []
+    },
+    "WZ6773": {
+      "current_word": "麻心汤圆",
+      "history": []
+    },
+    "WZ6774": {
+      "current_word": "擂沙汤圆",
+      "history": []
+    },
+    "WZ6775": {
+      "current_word": "冬至圆",
+      "history": []
+    },
+    "WZ6776": {
+      "current_word": "麻心",
+      "history": []
+    },
+    "WZ6777": {
+      "current_word": "粽儿",
+      "history": []
+    },
+    "WZ6778": {
+      "current_word": "灰汤粽",
+      "history": []
+    },
+    "WZ6779": {
+      "current_word": "松糕",
+      "history": []
+    },
+    "WZ6780": {
+      "current_word": "猪油糕",
+      "history": []
+    },
+    "WZ6781": {
+      "current_word": "九层糕",
+      "history": []
+    },
+    "WZ6782": {
+      "current_word": "双炊糕",
+      "history": []
+    },
+    "WZ6783": {
+      "current_word": "糖糕",
+      "history": []
+    },
+    "WZ6784": {
+      "current_word": "印糕",
+      "history": []
+    },
+    "WZ6785": {
+      "current_word": "乌饭糕",
+      "history": []
+    },
+    "WZ6786": {
+      "current_word": "橘红糕",
+      "history": []
+    },
+    "WZ6787": {
+      "current_word": "马蹄松",
+      "history": []
+    },
+    "WZ6788": {
+      "current_word": "桥墩月饼",
+      "history": []
+    },
+    "WZ6789": {
+      "current_word": "麻巧",
+      "history": []
+    },
+    "WZ6790": {
+      "current_word": "麻糍",
+      "history": []
+    },
+    "WZ6791": {
+      "current_word": "糖年糕",
+      "history": []
+    },
+    "WZ6792": {
+      "current_word": "油枣",
+      "history": []
+    },
+    "WZ6793": {
+      "current_word": "冻米糖",
+      "history": []
+    },
+    "WZ6794": {
+      "current_word": "米胖",
+      "history": []
+    },
+    "WZ6795": {
+      "current_word": "寸金糖",
+      "history": []
+    },
+    "WZ6796": {
+      "current_word": "交切糖",
+      "history": []
+    },
+    "WZ6797": {
+      "current_word": "芙蓉糖",
+      "history": []
+    },
+    "WZ6798": {
+      "current_word": "泡泡",
+      "history": []
+    },
+    "WZ6799": {
+      "current_word": "鱼圆",
+      "history": []
+    },
+    "WZ6800": {
+      "current_word": "鱼饼",
+      "history": []
+    },
+    "WZ6801": {
+      "current_word": "敲鱼",
+      "history": []
+    },
+    "WZ6802": {
+      "current_word": "敲虾",
+      "history": []
+    },
+    "WZ6803": {
+      "current_word": "胶冻",
+      "history": []
+    },
+    "WZ6804": {
+      "current_word": "江蟹生",
+      "history": []
+    },
+    "WZ6805": {
+      "current_word": "盘菜生",
+      "history": []
+    },
+    "WZ6806": {
+      "current_word": "鸭赚",
+      "history": []
+    },
+    "WZ6807": {
+      "current_word": "杏仁腐",
+      "history": []
+    },
+    "WZ6808": {
+      "current_word": "青草豆腐",
+      "history": []
+    },
+    "WZ6809": {
+      "current_word": "番荠枣",
+      "history": []
+    },
+    "WZ6810": {
+      "current_word": "煨番荠",
+      "history": []
+    },
+    "WZ6811": {
+      "current_word": "鳗鲞",
+      "history": []
+    },
+    "WZ6812": {
+      "current_word": "虾虮",
+      "history": []
+    },
+    "WZ6813": {
+      "current_word": "茶食",
+      "history": []
+    },
+    "WZ6814": {
+      "current_word": "闲食",
+      "history": []
+    },
+    "WZ6815": {
+      "current_word": "配粥菜",
+      "history": []
+    },
+    "WZ6816": {
+      "current_word": "虾生",
+      "history": []
+    },
+    "WZ6817": {
+      "current_word": "蝤蠓",
+      "history": []
+    },
+    "WZ6818": {
+      "current_word": "白蟹",
+      "history": []
+    },
+    "WZ6819": {
+      "current_word": "跳鱼",
+      "history": []
+    },
+    "WZ6820": {
+      "current_word": "望潮",
+      "history": []
+    },
+    "WZ6821": {
+      "current_word": "蛎黄",
+      "history": []
+    },
+    "WZ6822": {
+      "current_word": "鱼鲞",
+      "history": []
+    },
+    "WZ6823": {
+      "current_word": "黄鱼鲞",
+      "history": []
+    },
+    "WZ6824": {
+      "current_word": "白鲞",
+      "history": []
+    },
+    "WZ6825": {
+      "current_word": "三丝敲鱼",
+      "history": []
+    },
+    "WZ6826": {
+      "current_word": "虾蛄",
+      "history": []
+    },
+    "WZ6827": {
+      "current_word": "鱼胶",
+      "history": []
+    },
+    "WZ6828": {
+      "current_word": "毛蟹",
+      "history": []
+    },
+    "WZ6829": {
+      "current_word": "胖头鱼",
+      "history": []
+    },
+    "WZ6830": {
+      "current_word": "酱油肉",
+      "history": []
+    },
+    "WZ6831": {
+      "current_word": "精肉",
+      "history": []
+    },
+    "WZ6832": {
+      "current_word": "夹心肉",
+      "history": []
+    },
+    "WZ6833": {
+      "current_word": "板油",
+      "history": []
+    },
+    "WZ6834": {
+      "current_word": "肉骨头",
+      "history": []
+    },
+    "WZ6835": {
+      "current_word": "猪脏",
+      "history": []
+    },
+    "WZ6836": {
+      "current_word": "鸡肫",
+      "history": []
+    },
+    "WZ6837": {
+      "current_word": "鸭肫",
+      "history": []
+    },
+    "WZ6838": {
+      "current_word": "鸡脚爪",
+      "history": []
+    },
+    "WZ6839": {
+      "current_word": "鸭卵",
+      "history": []
+    },
+    "WZ6840": {
+      "current_word": "咸鸭卵",
+      "history": []
+    },
+    "WZ6841": {
+      "current_word": "卵黄",
+      "history": []
+    },
+    "WZ6842": {
+      "current_word": "荷包卵",
+      "history": []
+    },
+    "WZ6843": {
+      "current_word": "茶叶卵",
+      "history": []
+    },
+    "WZ6844": {
+      "current_word": "天萝",
+      "history": []
+    },
+    "WZ6845": {
+      "current_word": "蒲瓜",
+      "history": []
+    },
+    "WZ6846": {
+      "current_word": "菜干",
+      "history": []
+    },
+    "WZ6847": {
+      "current_word": "菜头丝",
+      "history": []
+    },
+    "WZ6848": {
+      "current_word": "擂圆",
+      "history": []
+    },
+    "WZ6849": {
+      "current_word": "清明饼",
+      "history": []
+    },
+    "WZ6850": {
+      "current_word": "泡饭",
+      "history": []
+    },
+    "WZ6851": {
+      "current_word": "饭汤",
+      "history": []
+    },
+    "WZ6852": {
+      "current_word": "老酒",
+      "history": []
+    },
+    "WZ6853": {
+      "current_word": "白老酒",
+      "history": []
+    },
+    "WZ6854": {
+      "current_word": "酒娘",
+      "history": []
+    },
+    "WZ6855": {
+      "current_word": "红糟",
+      "history": []
+    },
+    "WZ6856": {
+      "current_word": "吃酒",
+      "history": []
+    },
+    "WZ6857": {
+      "current_word": "白煠",
+      "history": []
+    },
+    "WZ6858": {
+      "current_word": "毛蚶",
+      "history": []
+    },
+    "WZ6859": {
+      "current_word": "黄芽菜",
+      "history": []
+    },
+    "WZ6860": {
+      "current_word": "百叶",
+      "history": []
+    },
+    "WZ6861": {
+      "current_word": "油豆腐",
+      "history": []
+    },
+    "WZ6862": {
+      "current_word": "芋艿",
+      "history": []
+    },
+    "WZ6863": {
+      "current_word": "汤团",
+      "history": []
+    },
+    "WZ6864": {
+      "current_word": "肉圆",
+      "history": []
+    },
+    "WZ6865": {
+      "current_word": "猪头肉",
+      "history": []
+    },
+    "WZ6866": {
+      "current_word": "开洋",
+      "history": []
+    },
+    "WZ6867": {
+      "current_word": "咸肉",
+      "history": []
+    },
+    "WZ6868": {
+      "current_word": "松花卵",
+      "history": []
+    },
+    "WZ6869": {
+      "current_word": "菜蔬",
+      "history": []
+    },
+    "WZ6870": {
+      "current_word": "鸡毛菜",
+      "history": []
+    },
+    "WZ6871": {
+      "current_word": "虾潺",
+      "history": []
+    },
+    "WZ6872": {
+      "current_word": "鮸鱼",
+      "history": []
+    },
+    "WZ6873": {
+      "current_word": "血蚶",
+      "history": []
+    },
+    "WZ6874": {
+      "current_word": "蛏子",
+      "history": []
+    },
+    "WZ6875": {
+      "current_word": "海瓜子",
+      "history": []
+    },
+    "WZ6876": {
+      "current_word": "鱼冻",
+      "history": []
+    },
+    "WZ6877": {
+      "current_word": "肉冻",
+      "history": []
+    },
+    "WZ6878": {
+      "current_word": "头脑",
+      "history": []
+    },
+    "WZ6879": {
+      "current_word": "头壳",
+      "history": []
+    },
+    "WZ6880": {
+      "current_word": "额角头",
+      "history": []
+    },
+    "WZ6881": {
+      "current_word": "面嘴",
+      "history": []
+    },
+    "WZ6882": {
+      "current_word": "眼眉毛",
+      "history": []
+    },
+    "WZ6883": {
+      "current_word": "眼胞皮",
+      "history": []
+    },
+    "WZ6884": {
+      "current_word": "眼毛",
+      "history": []
+    },
+    "WZ6885": {
+      "current_word": "眼眵",
+      "history": []
+    },
+    "WZ6886": {
+      "current_word": "鼻头窟",
+      "history": []
+    },
+    "WZ6887": {
+      "current_word": "鼻脓",
+      "history": []
+    },
+    "WZ6888": {
+      "current_word": "耳窟",
+      "history": []
+    },
+    "WZ6889": {
+      "current_word": "嘴唇皮",
+      "history": []
+    },
+    "WZ6890": {
+      "current_word": "牙肉",
+      "history": []
+    },
+    "WZ6891": {
+      "current_word": "奶牙齿",
+      "history": []
+    },
+    "WZ6892": {
+      "current_word": "喉咙管",
+      "history": []
+    },
+    "WZ6893": {
+      "current_word": "喉咙核",
+      "history": []
+    },
+    "WZ6894": {
+      "current_word": "肩胛头",
+      "history": []
+    },
+    "WZ6895": {
+      "current_word": "背脊",
+      "history": []
+    },
+    "WZ6896": {
+      "current_word": "腰骨",
+      "history": []
+    },
+    "WZ6897": {
+      "current_word": "心口头",
+      "history": []
+    },
+    "WZ6898": {
+      "current_word": "肚皮",
+      "history": []
+    },
+    "WZ6899": {
+      "current_word": "尿脬",
+      "history": []
+    },
+    "WZ6900": {
+      "current_word": "手颈",
+      "history": []
+    },
+    "WZ6901": {
+      "current_word": "手板心",
+      "history": []
+    },
+    "WZ6902": {
+      "current_word": "手拐",
+      "history": []
+    },
+    "WZ6903": {
+      "current_word": "脚骨",
+      "history": []
+    },
+    "WZ6904": {
+      "current_word": "脚颈",
+      "history": []
+    },
+    "WZ6905": {
+      "current_word": "身胚",
+      "history": []
+    },
+    "WZ6906": {
+      "current_word": "骨头节",
+      "history": []
+    },
+    "WZ6907": {
+      "current_word": "老垢",
+      "history": []
+    },
+    "WZ6908": {
+      "current_word": "冷着",
+      "history": []
+    },
+    "WZ6909": {
+      "current_word": "热着",
+      "history": []
+    },
+    "WZ6910": {
+      "current_word": "发痧",
+      "history": []
+    },
+    "WZ6911": {
+      "current_word": "绞肠痧",
+      "history": []
+    },
+    "WZ6912": {
+      "current_word": "发寒热",
+      "history": []
+    },
+    "WZ6913": {
+      "current_word": "热度",
+      "history": []
+    },
+    "WZ6914": {
+      "current_word": "发哮",
+      "history": []
+    },
+    "WZ6915": {
+      "current_word": "气急",
+      "history": []
+    },
+    "WZ6916": {
+      "current_word": "风气",
+      "history": []
+    },
+    "WZ6917": {
+      "current_word": "胃气痛",
+      "history": []
+    },
+    "WZ6918": {
+      "current_word": "伤食",
+      "history": []
+    },
+    "WZ6919": {
+      "current_word": "大便闭",
+      "history": []
+    },
+    "WZ6920": {
+      "current_word": "热疖",
+      "history": []
+    },
+    "WZ6921": {
+      "current_word": "风块",
+      "history": []
+    },
+    "WZ6922": {
+      "current_word": "热痱",
+      "history": []
+    },
+    "WZ6923": {
+      "current_word": "缠腰蛇",
+      "history": []
+    },
+    "WZ6924": {
+      "current_word": "猪头肥",
+      "history": []
+    },
+    "WZ6925": {
+      "current_word": "出麻",
+      "history": []
+    },
+    "WZ6926": {
+      "current_word": "鱼鳞痣",
+      "history": []
+    },
+    "WZ6927": {
+      "current_word": "发脓",
+      "history": []
+    },
+    "WZ6928": {
+      "current_word": "发毒",
+      "history": []
+    },
+    "WZ6929": {
+      "current_word": "结壳",
+      "history": []
+    },
+    "WZ6930": {
+      "current_word": "乌青块",
+      "history": []
+    },
+    "WZ6931": {
+      "current_word": "生核",
+      "history": []
+    },
+    "WZ6932": {
+      "current_word": "爆拆",
+      "history": []
+    },
+    "WZ6933": {
+      "current_word": "偷针眼",
+      "history": []
+    },
+    "WZ6934": {
+      "current_word": "烂眼边",
+      "history": []
+    },
+    "WZ6935": {
+      "current_word": "短视眼",
+      "history": []
+    },
+    "WZ6936": {
+      "current_word": "耳重",
+      "history": []
+    },
+    "WZ6937": {
+      "current_word": "生口疮",
+      "history": []
+    },
+    "WZ6938": {
+      "current_word": "大颈泡",
+      "history": []
+    },
+    "WZ6939": {
+      "current_word": "转筋",
+      "history": []
+    },
+    "WZ6940": {
+      "current_word": "发羊癫",
+      "history": []
+    },
+    "WZ6941": {
+      "current_word": "小肠气",
+      "history": []
+    },
+    "WZ6942": {
+      "current_word": "缺嘴",
+      "history": []
+    },
+    "WZ6943": {
+      "current_word": "拐脚",
+      "history": []
+    },
+    "WZ6944": {
+      "current_word": "不好过",
+      "history": []
+    },
+    "WZ6945": {
+      "current_word": "不适意",
+      "history": []
+    },
+    "WZ6946": {
+      "current_word": "呒气力",
+      "history": []
+    },
+    "WZ6947": {
+      "current_word": "呒精神",
+      "history": []
+    },
+    "WZ6948": {
+      "current_word": "呒胃口",
+      "history": []
+    },
+    "WZ6949": {
+      "current_word": "口淡",
+      "history": []
+    },
+    "WZ6950": {
+      "current_word": "头脑重",
+      "history": []
+    },
+    "WZ6951": {
+      "current_word": "脚骨软",
+      "history": []
+    },
+    "WZ6952": {
+      "current_word": "喉咙哑",
+      "history": []
+    },
+    "WZ6953": {
+      "current_word": "心口闷",
+      "history": []
+    },
+    "WZ6954": {
+      "current_word": "饱滞",
+      "history": []
+    },
+    "WZ6955": {
+      "current_word": "作呕",
+      "history": []
+    },
+    "WZ6956": {
+      "current_word": "麻丝丝",
+      "history": []
+    },
+    "WZ6957": {
+      "current_word": "痒丝丝",
+      "history": []
+    },
+    "WZ6958": {
+      "current_word": "打冷噤",
+      "history": []
+    },
+    "WZ6959": {
+      "current_word": "哽着",
+      "history": []
+    },
+    "WZ6960": {
+      "current_word": "眼花花",
+      "history": []
+    },
+    "WZ6961": {
+      "current_word": "郎中",
+      "history": []
+    },
+    "WZ6962": {
+      "current_word": "搭脉",
+      "history": []
+    },
+    "WZ6963": {
+      "current_word": "药单",
+      "history": []
+    },
+    "WZ6964": {
+      "current_word": "撮药",
+      "history": []
+    },
+    "WZ6965": {
+      "current_word": "一帖药",
+      "history": []
+    },
+    "WZ6966": {
+      "current_word": "药丸儿",
+      "history": []
+    },
+    "WZ6967": {
+      "current_word": "量热度",
+      "history": []
+    },
+    "WZ6968": {
+      "current_word": "吊盐水",
+      "history": []
+    },
+    "WZ6969": {
+      "current_word": "退热",
+      "history": []
+    },
+    "WZ6970": {
+      "current_word": "定痛",
+      "history": []
+    },
+    "WZ6971": {
+      "current_word": "退肿",
+      "history": []
+    },
+    "WZ6972": {
+      "current_word": "戒口",
+      "history": []
+    },
+    "WZ6973": {
+      "current_word": "将养",
+      "history": []
+    },
+    "WZ6974": {
+      "current_word": "抓痧",
+      "history": []
+    },
+    "WZ6975": {
+      "current_word": "青草药",
+      "history": []
+    },
+    "WZ6976": {
+      "current_word": "伏茶",
+      "history": []
+    },
+    "WZ6977": {
+      "current_word": "捏骨",
+      "history": []
+    },
+    "WZ6978": {
+      "current_word": "流澜水",
+      "history": []
+    },
+    "WZ6979": {
+      "current_word": "眼泪水",
+      "history": []
+    },
+    "WZ6980": {
+      "current_word": "打呃",
+      "history": []
+    },
+    "WZ6981": {
+      "current_word": "打鼻鼾",
+      "history": []
+    },
+    "WZ6982": {
+      "current_word": "讲梦话",
+      "history": []
+    },
+    "WZ6983": {
+      "current_word": "发恶梦",
+      "history": []
+    },
+    "WZ6984": {
+      "current_word": "魇着",
+      "history": []
+    },
+    "WZ6985": {
+      "current_word": "困不着",
+      "history": []
+    },
+    "WZ6986": {
+      "current_word": "屙尿",
+      "history": []
+    },
+    "WZ6987": {
+      "current_word": "屙屎",
+      "history": []
+    },
+    "WZ6988": {
+      "current_word": "赖尿",
+      "history": []
+    },
+    "WZ6989": {
+      "current_word": "霎眼",
+      "history": []
+    },
+    "WZ6990": {
+      "current_word": "起鸡皮",
+      "history": []
+    },
+    "WZ6991": {
+      "current_word": "透大气",
+      "history": []
+    },
+    "WZ6992": {
+      "current_word": "有身",
+      "history": []
+    },
+    "WZ6993": {
+      "current_word": "做月里",
+      "history": []
+    },
+    "WZ6994": {
+      "current_word": "身上来爻",
+      "history": []
+    },
+    "WZ6995": {
+      "current_word": "落头发",
+      "history": []
+    },
+    "WZ6996": {
+      "current_word": "瘦落去",
+      "history": []
+    },
+    "WZ6997": {
+      "current_word": "呆大",
+      "history": []
+    },
+    "WZ6998": {
+      "current_word": "呆头鹅",
+      "history": []
+    },
+    "WZ6999": {
+      "current_word": "呆猪",
+      "history": []
+    },
+    "WZ7000": {
+      "current_word": "猪头三",
+      "history": []
+    },
+    "WZ7001": {
+      "current_word": "讨债鬼",
+      "history": []
+    },
+    "WZ7002": {
+      "current_word": "短命鬼",
+      "history": []
+    },
+    "WZ7003": {
+      "current_word": "饿死鬼",
+      "history": []
+    },
+    "WZ7004": {
+      "current_word": "馋痨坯",
+      "history": []
+    },
+    "WZ7005": {
+      "current_word": "懒坯",
+      "history": []
+    },
+    "WZ7006": {
+      "current_word": "懒骨头",
+      "history": []
+    },
+    "WZ7007": {
+      "current_word": "贱骨头",
+      "history": []
+    },
+    "WZ7008": {
+      "current_word": "贼骨头",
+      "history": []
+    },
+    "WZ7009": {
+      "current_word": "无用人",
+      "history": []
+    },
+    "WZ7010": {
+      "current_word": "饭桶",
+      "history": []
+    },
+    "WZ7011": {
+      "current_word": "败家子",
+      "history": []
+    },
+    "WZ7012": {
+      "current_word": "讨饭人",
+      "history": []
+    },
+    "WZ7013": {
+      "current_word": "讨饭相",
+      "history": []
+    },
+    "WZ7014": {
+      "current_word": "赖皮",
+      "history": []
+    },
+    "WZ7015": {
+      "current_word": "鬼精",
+      "history": []
+    },
+    "WZ7016": {
+      "current_word": "人精",
+      "history": []
+    },
+    "WZ7017": {
+      "current_word": "老鬼",
+      "history": []
+    },
+    "WZ7018": {
+      "current_word": "小鬼",
+      "history": []
+    },
+    "WZ7019": {
+      "current_word": "牛性",
+      "history": []
+    },
+    "WZ7020": {
+      "current_word": "犟头",
+      "history": []
+    },
+    "WZ7021": {
+      "current_word": "发癫",
+      "history": []
+    },
+    "WZ7022": {
+      "current_word": "癫头",
+      "history": []
+    },
+    "WZ7023": {
+      "current_word": "空心大佬倌",
+      "history": []
+    },
+    "WZ7024": {
+      "current_word": "烂污",
+      "history": []
+    },
+    "WZ7025": {
+      "current_word": "烂污货",
+      "history": []
+    },
+    "WZ7026": {
+      "current_word": "瘪三",
+      "history": []
+    },
+    "WZ7027": {
+      "current_word": "小赤佬",
+      "history": []
+    },
+    "WZ7028": {
+      "current_word": "死样怪气",
+      "history": []
+    },
+    "WZ7029": {
+      "current_word": "死人样",
+      "history": []
+    },
+    "WZ7030": {
+      "current_word": "触霉头",
+      "history": []
+    },
+    "WZ7031": {
+      "current_word": "倒灶",
+      "history": []
+    },
+    "WZ7032": {
+      "current_word": "刮皮",
+      "history": []
+    },
+    "WZ7033": {
+      "current_word": "小器鬼",
+      "history": []
+    },
+    "WZ7034": {
+      "current_word": "牛皮大王",
+      "history": []
+    },
+    "WZ7035": {
+      "current_word": "吹大炮",
+      "history": []
+    },
+    "WZ7036": {
+      "current_word": "嚼舌头",
+      "history": []
+    },
+    "WZ7037": {
+      "current_word": "多嘴婆",
+      "history": []
+    },
+    "WZ7038": {
+      "current_word": "长舌妇",
+      "history": []
+    },
+    "WZ7039": {
+      "current_word": "乱话三千",
+      "history": []
+    },
+    "WZ7040": {
+      "current_word": "猢狲精",
+      "history": []
+    },
+    "WZ7041": {
+      "current_word": "妖精",
+      "history": []
+    },
+    "WZ7042": {
+      "current_word": "野猫",
+      "history": []
+    },
+    "WZ7043": {
+      "current_word": "野头",
+      "history": []
+    },
+    "WZ7044": {
+      "current_word": "吃白食",
+      "history": []
+    },
+    "WZ7045": {
+      "current_word": "吃死饭",
+      "history": []
+    },
+    "WZ7046": {
+      "current_word": "粗坯",
+      "history": []
+    },
+    "WZ7047": {
+      "current_word": "花头经",
+      "history": []
+    },
+    "WZ7048": {
+      "current_word": "花头",
+      "history": []
+    },
+    "WZ7049": {
+      "current_word": "七搭八搭",
+      "history": []
+    },
+    "WZ7050": {
+      "current_word": "夹七夹八",
+      "history": []
+    },
+    "WZ7051": {
+      "current_word": "眼睛生头顶",
+      "history": []
+    },
+    "WZ7052": {
+      "current_word": "寿头",
+      "history": []
+    },
+    "WZ7053": {
+      "current_word": "寿头寿脑",
+      "history": []
+    },
+    "WZ7054": {
+      "current_word": "戆头",
+      "history": []
+    },
+    "WZ7055": {
+      "current_word": "拆烂污",
+      "history": []
+    },
+    "WZ7056": {
+      "current_word": "捣糨糊",
+      "history": []
+    },
+    "WZ7057": {
+      "current_word": "绒线",
+      "history": []
+    },
+    "WZ7058": {
+      "current_word": "绒线衫",
+      "history": []
+    },
+    "WZ7059": {
+      "current_word": "绒线帽",
+      "history": []
+    },
+    "WZ7060": {
+      "current_word": "线衫",
+      "history": []
+    },
+    "WZ7061": {
+      "current_word": "棉毛衫",
+      "history": []
+    },
+    "WZ7062": {
+      "current_word": "棉毛裤",
+      "history": []
+    },
+    "WZ7063": {
+      "current_word": "卫生衫",
+      "history": []
+    },
+    "WZ7064": {
+      "current_word": "卫生裤",
+      "history": []
+    },
+    "WZ7065": {
+      "current_word": "汗背心",
+      "history": []
+    },
+    "WZ7066": {
+      "current_word": "罩衫",
+      "history": []
+    },
+    "WZ7067": {
+      "current_word": "布衫",
+      "history": []
+    },
+    "WZ7068": {
+      "current_word": "大襟衫",
+      "history": []
+    },
+    "WZ7069": {
+      "current_word": "夹里",
+      "history": []
+    },
+    "WZ7070": {
+      "current_word": "领头",
+      "history": []
+    },
+    "WZ7071": {
+      "current_word": "纽儿",
+      "history": []
+    },
+    "WZ7072": {
+      "current_word": "纽襻",
+      "history": []
+    },
+    "WZ7073": {
+      "current_word": "插袋",
+      "history": []
+    },
+    "WZ7074": {
+      "current_word": "裤脚管",
+      "history": []
+    },
+    "WZ7075": {
+      "current_word": "袖套",
+      "history": []
+    },
+    "WZ7076": {
+      "current_word": "套鞋",
+      "history": []
+    },
+    "WZ7077": {
+      "current_word": "钉鞋",
+      "history": []
+    },
+    "WZ7078": {
+      "current_word": "洋袜",
+      "history": []
+    },
+    "WZ7079": {
+      "current_word": "袜底",
+      "history": []
+    },
+    "WZ7080": {
+      "current_word": "帽舌",
+      "history": []
+    },
+    "WZ7081": {
+      "current_word": "箬笠",
+      "history": []
+    },
+    "WZ7082": {
+      "current_word": "棕衣",
+      "history": []
+    },
+    "WZ7083": {
+      "current_word": "抱裙",
+      "history": []
+    },
+    "WZ7084": {
+      "current_word": "洋布",
+      "history": []
+    },
+    "WZ7085": {
+      "current_word": "衣袋",
+      "history": []
+    },
+    "WZ7086": {
+      "current_word": "屋里",
+      "history": []
+    },
+    "WZ7087": {
+      "current_word": "屋檐头",
+      "history": []
+    },
+    "WZ7088": {
+      "current_word": "堂前",
+      "history": []
+    },
+    "WZ7089": {
+      "current_word": "灶前",
+      "history": []
+    },
+    "WZ7090": {
+      "current_word": "灶头",
+      "history": []
+    },
+    "WZ7091": {
+      "current_word": "镬盖",
+      "history": []
+    },
+    "WZ7092": {
+      "current_word": "镬铲",
+      "history": []
+    },
+    "WZ7093": {
+      "current_word": "碗盏",
+      "history": []
+    },
+    "WZ7094": {
+      "current_word": "箸笼",
+      "history": []
+    },
+    "WZ7095": {
+      "current_word": "汤匙",
+      "history": []
+    },
+    "WZ7096": {
+      "current_word": "厨刀",
+      "history": []
+    },
+    "WZ7097": {
+      "current_word": "饭甑",
+      "history": []
+    },
+    "WZ7098": {
+      "current_word": "饭勺",
+      "history": []
+    },
+    "WZ7099": {
+      "current_word": "缸甏",
+      "history": []
+    },
+    "WZ7100": {
+      "current_word": "水缸",
+      "history": []
+    },
+    "WZ7101": {
+      "current_word": "瓯",
+      "history": []
+    },
+    "WZ7102": {
+      "current_word": "灶灰",
+      "history": []
+    },
+    "WZ7103": {
+      "current_word": "火钳",
+      "history": []
+    },
+    "WZ7104": {
+      "current_word": "被头",
+      "history": []
+    },
+    "WZ7105": {
+      "current_word": "絮被",
+      "history": []
+    },
+    "WZ7106": {
+      "current_word": "枕头心",
+      "history": []
+    },
+    "WZ7107": {
+      "current_word": "交椅",
+      "history": []
+    },
+    "WZ7108": {
+      "current_word": "长凳",
+      "history": []
+    },
+    "WZ7109": {
+      "current_word": "橱",
+      "history": []
+    },
+    "WZ7110": {
+      "current_word": "窗槛",
+      "history": []
+    },
+    "WZ7111": {
+      "current_word": "门扇",
+      "history": []
+    },
+    "WZ7112": {
+      "current_word": "门闩",
+      "history": []
+    },
+    "WZ7113": {
+      "current_word": "锁匙",
+      "history": []
+    },
+    "WZ7114": {
+      "current_word": "锁头",
+      "history": []
+    },
+    "WZ7115": {
+      "current_word": "灰壁",
+      "history": []
+    },
+    "WZ7116": {
+      "current_word": "粪坑",
+      "history": []
+    },
+    "WZ7117": {
+      "current_word": "尿桶",
+      "history": []
+    },
+    "WZ7118": {
+      "current_word": "面盆",
+      "history": []
+    },
+    "WZ7119": {
+      "current_word": "脚桶",
+      "history": []
+    },
+    "WZ7120": {
+      "current_word": "浴桶",
+      "history": []
+    },
+    "WZ7121": {
+      "current_word": "粪箕",
+      "history": []
+    },
+    "WZ7122": {
+      "current_word": "针线笸箩",
+      "history": []
+    },
+    "WZ7123": {
+      "current_word": "鰗鯸鱼",
+      "history": []
+    },
+    "WZ7124": {
+      "current_word": "黄鱼儿",
+      "history": []
+    },
+    "WZ7125": {
+      "current_word": "胶鱼",
+      "history": []
+    },
+    "WZ7126": {
+      "current_word": "乌贼鱼",
+      "history": []
+    },
+    "WZ7127": {
+      "current_word": "墨斗鱼",
+      "history": []
+    },
+    "WZ7128": {
+      "current_word": "泥螺",
+      "history": []
+    },
+    "WZ7129": {
+      "current_word": "蛤蜊儿",
+      "history": []
+    },
+    "WZ7130": {
+      "current_word": "蟟虫",
+      "history": []
+    },
+    "WZ7131": {
+      "current_word": "蟧蟓",
+      "history": []
+    },
+    "WZ7132": {
+      "current_word": "蠽蟟",
+      "history": []
+    },
+    "WZ7133": {
+      "current_word": "螥蝇",
+      "history": []
+    },
+    "WZ7134": {
+      "current_word": "虼蚤",
+      "history": []
+    },
+    "WZ7135": {
+      "current_word": "蚁公",
+      "history": []
+    },
+    "WZ7136": {
+      "current_word": "蟢蛛",
+      "history": []
+    },
+    "WZ7137": {
+      "current_word": "蜈蚣虫",
+      "history": []
+    },
+    "WZ7138": {
+      "current_word": "蚰蜒",
+      "history": []
+    },
+    "WZ7139": {
+      "current_word": "曲蟮",
+      "history": []
+    },
+    "WZ7140": {
+      "current_word": "萤火虫儿",
+      "history": []
+    },
+    "WZ7141": {
+      "current_word": "蟑螂儿",
+      "history": []
+    },
+    "WZ7142": {
+      "current_word": "虾公",
+      "history": []
+    },
+    "WZ7143": {
+      "current_word": "虾姑",
+      "history": []
+    },
+    "WZ7144": {
+      "current_word": "蟹公",
+      "history": []
+    },
+    "WZ7145": {
+      "current_word": "蟹母",
+      "history": []
+    },
+    "WZ7146": {
+      "current_word": "蟛蜞",
+      "history": []
+    },
+    "WZ7147": {
+      "current_word": "龟儿",
+      "history": []
+    },
+    "WZ7148": {
+      "current_word": "癞头蛤蟆",
+      "history": []
+    },
+    "WZ7149": {
+      "current_word": "蛇虫",
+      "history": []
+    },
+    "WZ7150": {
+      "current_word": "鸟儿",
+      "history": []
+    },
+    "WZ7151": {
+      "current_word": "鸦鹊",
+      "history": []
+    },
+    "WZ7152": {
+      "current_word": "鸡公",
+      "history": []
+    },
+    "WZ7153": {
+      "current_word": "鸡母",
+      "history": []
+    },
+    "WZ7154": {
+      "current_word": "鸭公",
+      "history": []
+    },
+    "WZ7155": {
+      "current_word": "鸭母",
+      "history": []
+    },
+    "WZ7156": {
+      "current_word": "猪公",
+      "history": []
+    },
+    "WZ7157": {
+      "current_word": "猪母",
+      "history": []
+    },
+    "WZ7158": {
+      "current_word": "猪儿",
+      "history": []
+    },
+    "WZ7159": {
+      "current_word": "牛公",
+      "history": []
+    },
+    "WZ7160": {
+      "current_word": "牛母",
+      "history": []
+    },
+    "WZ7161": {
+      "current_word": "狗公",
+      "history": []
+    },
+    "WZ7162": {
+      "current_word": "狗母",
+      "history": []
+    },
+    "WZ7163": {
+      "current_word": "猫儿",
+      "history": []
+    },
+    "WZ7164": {
+      "current_word": "老鼠儿",
+      "history": []
+    },
+    "WZ7165": {
+      "current_word": "番薯",
+      "history": []
+    },
+    "WZ7166": {
+      "current_word": "马铃薯儿",
+      "history": []
+    },
+    "WZ7167": {
+      "current_word": "落苏",
+      "history": []
+    },
+    "WZ7168": {
+      "current_word": "葱头",
+      "history": []
+    },
+    "WZ7169": {
+      "current_word": "蒜头",
+      "history": []
+    },
+    "WZ7170": {
+      "current_word": "豆儿",
+      "history": []
+    },
+    "WZ7171": {
+      "current_word": "瓯柑",
+      "history": []
+    },
+    "WZ7172": {
+      "current_word": "月亮光",
+      "history": []
+    },
+    "WZ7173": {
+      "current_word": "星宿",
+      "history": []
+    },
+    "WZ7174": {
+      "current_word": "风头",
+      "history": []
+    },
+    "WZ7175": {
+      "current_word": "大风",
+      "history": []
+    },
+    "WZ7176": {
+      "current_word": "雨水",
+      "history": []
+    },
+    "WZ7177": {
+      "current_word": "雨毛",
+      "history": []
+    },
+    "WZ7178": {
+      "current_word": "阵头雨",
+      "history": []
+    },
+    "WZ7179": {
+      "current_word": "雷公",
+      "history": []
+    },
+    "WZ7180": {
+      "current_word": "云头",
+      "history": []
+    },
+    "WZ7181": {
+      "current_word": "雾露",
+      "history": []
+    },
+    "WZ7182": {
+      "current_word": "雪子",
+      "history": []
+    },
+    "WZ7183": {
+      "current_word": "冰冻",
+      "history": []
+    },
+    "WZ7184": {
+      "current_word": "潮水",
+      "history": []
+    },
+    "WZ7185": {
+      "current_word": "溪坑",
+      "history": []
+    },
+    "WZ7186": {
+      "current_word": "水坑",
+      "history": []
+    },
+    "WZ7187": {
+      "current_word": "山头",
+      "history": []
+    },
+    "WZ7188": {
+      "current_word": "岩头",
+      "history": []
+    },
+    "WZ7189": {
+      "current_word": "田坂",
+      "history": []
+    },
+    "WZ7190": {
+      "current_word": "园地",
+      "history": []
+    },
+    "WZ7191": {
+      "current_word": "火烧山",
+      "history": []
+    },
+    "WZ7192": {
+      "current_word": "地动",
+      "history": []
+    },
+    "WZ7193": {
+      "current_word": "今朝",
+      "history": []
+    },
+    "WZ7194": {
+      "current_word": "日里",
+      "history": []
+    },
+    "WZ7195": {
+      "current_word": "夜里",
+      "history": []
+    },
+    "WZ7196": {
+      "current_word": "早起",
+      "history": []
+    },
+    "WZ7197": {
+      "current_word": "晏昼",
+      "history": []
+    },
+    "WZ7198": {
+      "current_word": "下昼",
+      "history": []
+    },
+    "WZ7199": {
+      "current_word": "日头出",
+      "history": []
+    },
+    "WZ7200": {
+      "current_word": "日头落",
+      "history": []
+    },
+    "WZ7201": {
+      "current_word": "一歇",
+      "history": []
+    },
+    "WZ7202": {
+      "current_word": "一歇歇",
+      "history": []
+    },
+    "WZ7203": {
+      "current_word": "老早",
+      "history": []
+    },
+    "WZ7204": {
+      "current_word": "前头",
+      "history": []
+    },
+    "WZ7205": {
+      "current_word": "后头",
+      "history": []
+    },
+    "WZ7206": {
+      "current_word": "上头",
+      "history": []
+    },
+    "WZ7207": {
+      "current_word": "下头",
+      "history": []
+    },
+    "WZ7208": {
+      "current_word": "里头",
+      "history": []
+    },
+    "WZ7209": {
+      "current_word": "外头",
+      "history": []
+    },
+    "WZ7210": {
+      "current_word": "边头",
+      "history": []
+    },
+    "WZ7211": {
+      "current_word": "对过",
+      "history": []
+    },
+    "WZ7212": {
+      "current_word": "左手边",
+      "history": []
+    },
+    "WZ7213": {
+      "current_word": "右手边",
+      "history": []
+    },
+    "WZ7214": {
+      "current_word": "近边",
+      "history": []
+    },
+    "WZ7215": {
+      "current_word": "远边",
+      "history": []
+    },
+    "WZ7216": {
+      "current_word": "屋边",
+      "history": []
+    },
+    "WZ7217": {
+      "current_word": "火气",
+      "history": []
+    },
+    "WZ7218": {
+      "current_word": "发火",
+      "history": []
+    },
+    "WZ7219": {
+      "current_word": "气",
+      "history": []
+    },
+    "WZ7220": {
+      "current_word": "心疼",
+      "history": []
+    },
+    "WZ7221": {
+      "current_word": "挂心",
+      "history": []
+    },
+    "WZ7222": {
+      "current_word": "厌气",
+      "history": []
+    },
+    "WZ7223": {
+      "current_word": "糊涂",
+      "history": []
+    },
+    "WZ7224": {
+      "current_word": "吃饭未",
+      "history": []
+    },
+    "WZ7225": {
+      "current_word": "吃过未",
+      "history": []
+    },
+    "WZ7226": {
+      "current_word": "到何里去",
+      "history": []
+    },
+    "WZ7227": {
+      "current_word": "何里来",
+      "history": []
+    },
+    "WZ7228": {
+      "current_word": "身体好否",
+      "history": []
+    },
+    "WZ7229": {
+      "current_word": "近来好否",
+      "history": []
+    },
+    "WZ7230": {
+      "current_word": "忙否",
+      "history": []
+    },
+    "WZ7231": {
+      "current_word": "多谢",
+      "history": []
+    },
+    "WZ7232": {
+      "current_word": "劳烦",
+      "history": []
+    },
+    "WZ7233": {
+      "current_word": "请吃茶",
+      "history": []
+    },
+    "WZ7234": {
+      "current_word": "慢慢走",
+      "history": []
+    },
+    "WZ7235": {
+      "current_word": "再会",
+      "history": []
+    },
+    "WZ7236": {
+      "current_word": "下次再来",
+      "history": []
+    },
+    "WZ7237": {
+      "current_word": "贺喜",
+      "history": []
+    },
+    "WZ7238": {
+      "current_word": "顺风",
+      "history": []
+    },
+    "WZ7239": {
+      "current_word": "做亲",
+      "history": []
+    },
+    "WZ7240": {
+      "current_word": "讨老婆",
+      "history": []
+    },
+    "WZ7241": {
+      "current_word": "嫁女",
+      "history": []
+    },
+    "WZ7242": {
+      "current_word": "新郎官",
+      "history": []
+    },
+    "WZ7243": {
+      "current_word": "新娘子",
+      "history": []
+    },
+    "WZ7244": {
+      "current_word": "媒人",
+      "history": []
+    },
+    "WZ7245": {
+      "current_word": "定亲",
+      "history": []
+    },
+    "WZ7246": {
+      "current_word": "聘礼",
+      "history": []
+    },
+    "WZ7247": {
+      "current_word": "嫁妆",
+      "history": []
+    },
+    "WZ7248": {
+      "current_word": "喜酒",
+      "history": []
+    },
+    "WZ7249": {
+      "current_word": "拜堂",
+      "history": []
+    },
+    "WZ7250": {
+      "current_word": "洞房",
+      "history": []
+    },
+    "WZ7251": {
+      "current_word": "回门",
+      "history": []
+    },
+    "WZ7252": {
+      "current_word": "满月",
+      "history": []
+    },
+    "WZ7253": {
+      "current_word": "做寿",
+      "history": []
+    },
+    "WZ7254": {
+      "current_word": "过世",
+      "history": []
+    },
+    "WZ7255": {
+      "current_word": "老了",
+      "history": []
+    },
+    "WZ7256": {
+      "current_word": "出殡",
+      "history": []
+    },
+    "WZ7257": {
+      "current_word": "祭祖",
+      "history": []
+    },
+    "WZ7258": {
+      "current_word": "烧纸",
+      "history": []
+    },
+    "WZ7259": {
+      "current_word": "守灵",
+      "history": []
+    },
+    "WZ7260": {
+      "current_word": "白事",
+      "history": []
+    },
+    "WZ7261": {
+      "current_word": "红事",
+      "history": []
+    },
+    "WZ7262": {
+      "current_word": "周年",
+      "history": []
+    },
+    "WZ7263": {
+      "current_word": "田塍",
+      "history": []
+    },
+    "WZ7264": {
+      "current_word": "山地",
+      "history": []
+    },
+    "WZ7265": {
+      "current_word": "犁田",
+      "history": []
+    },
+    "WZ7266": {
+      "current_word": "耙田",
+      "history": []
+    },
+    "WZ7267": {
+      "current_word": "播谷",
+      "history": []
+    },
+    "WZ7268": {
+      "current_word": "育秧",
+      "history": []
+    },
+    "WZ7269": {
+      "current_word": "拔秧",
+      "history": []
+    },
+    "WZ7270": {
+      "current_word": "插秧",
+      "history": []
+    },
+    "WZ7271": {
+      "current_word": "耘田",
+      "history": []
+    },
+    "WZ7272": {
+      "current_word": "车水",
+      "history": []
+    },
+    "WZ7273": {
+      "current_word": "放水",
+      "history": []
+    },
+    "WZ7274": {
+      "current_word": "壅肥",
+      "history": []
+    },
+    "WZ7275": {
+      "current_word": "割稻",
+      "history": []
+    },
+    "WZ7276": {
+      "current_word": "打谷",
+      "history": []
+    },
+    "WZ7277": {
+      "current_word": "晒谷",
+      "history": []
+    },
+    "WZ7278": {
+      "current_word": "簸谷",
+      "history": []
+    },
+    "WZ7279": {
+      "current_word": "碾米",
+      "history": []
+    },
+    "WZ7280": {
+      "current_word": "舂米",
+      "history": []
+    },
+    "WZ7281": {
+      "current_word": "耙",
+      "history": []
+    },
+    "WZ7282": {
+      "current_word": "水车",
+      "history": []
+    },
+    "WZ7283": {
+      "current_word": "粪桶",
+      "history": []
+    },
+    "WZ7284": {
+      "current_word": "菜秧",
+      "history": []
+    },
+    "WZ7285": {
+      "current_word": "买卖",
+      "history": []
+    },
+    "WZ7286": {
+      "current_word": "伙计",
+      "history": []
+    },
+    "WZ7287": {
+      "current_word": "价钱",
+      "history": []
+    },
+    "WZ7288": {
+      "current_word": "还价",
+      "history": []
+    },
+    "WZ7289": {
+      "current_word": "本钱",
+      "history": []
+    },
+    "WZ7290": {
+      "current_word": "赚钱",
+      "history": []
+    },
+    "WZ7291": {
+      "current_word": "亏本",
+      "history": []
+    },
+    "WZ7292": {
+      "current_word": "现钱",
+      "history": []
+    },
+    "WZ7293": {
+      "current_word": "铜钱",
+      "history": []
+    },
+    "WZ7294": {
+      "current_word": "银元",
+      "history": []
+    },
+    "WZ7295": {
+      "current_word": "秤杆",
+      "history": []
+    },
+    "WZ7296": {
+      "current_word": "斤两",
+      "history": []
+    },
+    "WZ7297": {
+      "current_word": "市面",
+      "history": []
+    },
+    "WZ7298": {
+      "current_word": "渡口",
+      "history": []
+    },
+    "WZ7299": {
+      "current_word": "包袱",
+      "history": []
+    },
+    "WZ7300": {
+      "current_word": "挑担",
+      "history": []
+    },
+    "WZ7301": {
+      "current_word": "推车",
+      "history": []
+    },
+    "WZ7302": {
+      "current_word": "拉车",
+      "history": []
+    },
+    "WZ7303": {
+      "current_word": "读书",
+      "history": []
+    },
+    "WZ7304": {
+      "current_word": "读书人",
+      "history": []
+    },
+    "WZ7305": {
+      "current_word": "先生",
+      "history": []
+    },
+    "WZ7306": {
+      "current_word": "教书先生",
+      "history": []
+    },
+    "WZ7307": {
+      "current_word": "进学堂",
+      "history": []
+    },
+    "WZ7308": {
+      "current_word": "歇夏",
+      "history": []
+    },
+    "WZ7309": {
+      "current_word": "歇冬",
+      "history": []
+    },
+    "WZ7310": {
+      "current_word": "歇昼",
+      "history": []
+    },
+    "WZ7311": {
+      "current_word": "功课",
+      "history": []
+    },
+    "WZ7312": {
+      "current_word": "写字",
+      "history": []
+    },
+    "WZ7313": {
+      "current_word": "铅笔芯",
+      "history": []
+    },
+    "WZ7314": {
+      "current_word": "墨水笔",
+      "history": []
+    },
+    "WZ7315": {
+      "current_word": "橡皮擦",
+      "history": []
+    },
+    "WZ7316": {
+      "current_word": "格尺",
+      "history": []
+    },
+    "WZ7317": {
+      "current_word": "书包袋",
+      "history": []
+    },
+    "WZ7318": {
+      "current_word": "讲台桌",
+      "history": []
+    },
+    "WZ7319": {
+      "current_word": "桌椅",
+      "history": []
+    },
+    "WZ7320": {
+      "current_word": "黑板揩",
+      "history": []
+    },
+    "WZ7321": {
+      "current_word": "粉笔灰",
+      "history": []
+    },
+    "WZ7322": {
+      "current_word": "考场",
+      "history": []
+    },
+    "WZ7323": {
+      "current_word": "考卷",
+      "history": []
+    },
+    "WZ7324": {
+      "current_word": "批卷",
+      "history": []
+    },
+    "WZ7325": {
+      "current_word": "打分",
+      "history": []
+    },
+    "WZ7326": {
+      "current_word": "吃鸭卵",
+      "history": []
+    },
+    "WZ7327": {
+      "current_word": "吃大饼",
+      "history": []
+    },
+    "WZ7328": {
+      "current_word": "逃学",
+      "history": []
+    },
+    "WZ7329": {
+      "current_word": "认字",
+      "history": []
+    },
+    "WZ7330": {
+      "current_word": "念书",
+      "history": []
+    },
+    "WZ7331": {
+      "current_word": "图画",
+      "history": []
+    },
+    "WZ7332": {
+      "current_word": "唱歌课",
       "history": []
     }
   },
